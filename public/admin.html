@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Admin Control</title>
+  <meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div class="topbar">
+      <div class="brand-card">
+        <div class="brand-row">
+          <div>
+            <div class="brand-title">Admin Control</div>
+            <div class="brand-sub">Quản lý bot và gửi lệnh remote an toàn</div>
+          </div>
+          <button id="logoutBtn" class="btn btn-secondary">Đăng xuất</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="toolbar">
+        <div class="section-title" style="margin:0">Bots</div>
+        <input id="searchInput" class="search" placeholder="Tìm bot..." style="max-width:220px">
+      </div>
+      <div class="cards" id="adminCards"></div>
+    </section>
+  </div>
+  <script src="/admin.js"></script>
+</body>
+</html>
